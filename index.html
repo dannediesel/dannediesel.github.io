@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c18">
+  <title>Daneyal A. · Mjukvaruutveckling i Linköping</title>
+  <meta name="description" content="Jag heter Daneyal och läser mjukvaruteknik vid Linköpings universitet. Prova Swedle och Elemental Tower Defense eller se mina bidrag till Storybook.">
+  <link rel="canonical" href="https://dannediesel.github.io/">
+  <meta property="og:url" content="https://dannediesel.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daneyal A. · Portfolio">
+  <meta property="og:description" content="Web apps, games and open source contributions from Linköping, Sweden.">
+  <meta property="og:image" content="https://dannediesel.github.io/desk.webp">
+  <meta property="og:image:alt" content="Pixel art of a computer and a cat in front of a sunset over Linköping">
+  <link rel="icon" href="cat.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="SpaceGrotesk_700Bold.woff" type="font/woff" crossorigin>
+  <link rel="preload" as="image" href="desk.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.62c.58.1.8-.26.8-.56v-2.17c-3.24.7-3.92-1.37-3.92-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.71 1.26 3.38.96.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.2a11 11 0 0 1 5.83 0c2.23-1.51 3.2-1.2 3.2-1.2.64 1.6.24 2.78.12 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.15v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path d="M20.5 1h-17A2.5 2.5 0 0 0 1 3.5v17A2.5 2.5 0 0 0 3.5 23h17a2.5 2.5 0 0 0 2.5-2.5v-17A2.5 2.5 0 0 0 20.5 1ZM8.1 19.8H4.8V9.2h3.3zM6.45 7.7a1.94 1.94 0 1 1 0-3.88 1.94 1.94 0 0 1 0 3.88ZM20 19.8h-3.3v-5.16c0-1.23-.04-2.81-1.73-2.81-1.72 0-2 1.34-2 2.72v5.25H9.7V9.2h3.14v1.45h.05A3.43 3.43 0 0 1 16 8.94c3.33 0 4 2.2 4 5.06Z"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2 4h8v2h2v2h10v12H2zm2 2v3h6V8H8V6zm0 5v7h16v-7z"/></symbol>
+    <symbol id="grid" viewBox="0 0 20 20"><path d="M1 1h7.5v7.5H1zm10.5 0H19v7.5h-7.5zM1 11.5h7.5V19H1zm10.5 0H19V19h-7.5z"/></symbol>
+    <symbol id="branch" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2 3h7v7H7v4h5v-2h3V9h-2V2h7v7h-3v5h-3v2H7v1h2v6H2v-6h2v-7H2zm2 2v3h3V5zm11-1v3h3V4zM4 19v2h3v-2z"/></symbol>
+    <symbol id="play" viewBox="0 0 18 18"><path d="M4 2h2v1h2v2h2v1h2v2h2v2h-2v2h-2v1H8v2H6v1H4z"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.1" d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 4l16 16M20 4 4 20"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20v2H2zm0 6h20v2H2zm0 6h20v2H2z"/></symbol>
+    <symbol id="person" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8 3h8v2h2v6h-2v2H8v-2H6V5h2zm2 2v2H8v2h2v2h4V9h2V7h-2V5zM6 15h12v2h3v5h-2v-3h-3v-2H8v2H5v3H3v-5h3z"/></symbol>
+    <symbol id="heart" viewBox="0 0 16 14"><path d="M2 0h4v2h4V0h4v2h2v5h-2v2h-2v2h-2v2H9v1H7v-1H6v-2H4V9H2V7H0V2h2z"/><path fill="#ffddc3" d="M2 2h3v1H3v2H2z"/></symbol>
+  </svg>
+  <a class="skip" href="#main" data-en="Skip to content">Till innehållet</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="cat.svg" alt="" width="39" height="35">daneyal<span>_</span></a>
+      <nav id="nav" aria-label="Meny" data-label="Menu">
+        <a href="#projects" data-en="Projects">Projekt</a>
+        <a href="#open-source" lang="en">Open source</a>
+        <a href="#about" data-en="About me">Om mig</a>
+        <a class="linkedin" href="https://www.linkedin.com/in/daneyal-a-318232174/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Språk" data-label="Language">
+        <button type="button" lang="sv" aria-label="Svenska" data-lang="sv" aria-pressed="true">SV</button><span aria-hidden="true">/</span><button type="button" lang="en" aria-label="English" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="burger" aria-controls="nav" aria-expanded="false" aria-label="Meny" data-label="Menu"><svg aria-hidden="true"><use href="#menu"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="art">
+        <img src="desk.webp" alt="" width="1962" height="802" fetchpriority="high">
+        <button class="pet" aria-label="Klappa katten" data-label="Pet the cat"><svg aria-hidden="true"><use href="#heart"/></svg></button>
+      </div>
+      <div class="wrap intro">
+        <h1 id="name"><span data-en="Hi, I’m">Hej, jag är</span>Daneyal<span class="period">.</span></h1>
+        <p data-en="I study software engineering at Linköping University. I enjoy building web apps, developing games and contributing to open source projects.">Jag läser mjukvaruteknik vid Linköpings universitet. Jag tycker om att bygga webbappar, utveckla spel och bidra till projekt med öppen källkod.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects"><svg aria-hidden="true"><use href="#grid"/></svg><span data-en="View projects">Se projekt</span></a>
+          <a class="btn ghost" href="https://github.com/dannediesel" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="projects" aria-labelledby="work-heading">
+      <h2 id="work-heading"><svg aria-hidden="true"><use href="#folder"/></svg><span data-en="Selected projects">Utvalda projekt</span></h2>
+      <div class="projects">
+        <article class="project">
+          <button type="button" class="cover" data-demo aria-label="Prova en kort demo av Swedle" data-label="Play a short Swedle demo"><img src="swedle.webp" alt="" width="1260" height="630"></button>
+          <div class="info">
+            <h3>Swedle</h3>
+            <p data-en="Can you guess a Swedish international footballer in eight tries? I built the game so everyone gets the same player each day, but each person can pick up where they left off.">Kan du gissa rätt svensk landslagsspelare på åtta försök? Jag byggde spelet så att alla får samma spelare varje dag och kan fortsätta där de slutade.</p>
+            <ul class="tech"><li>React</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li></ul>
+            <div class="links">
+              <button class="accent" type="button" data-demo><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Try demo">Prova demo</span></button>
+              <a href="https://swedle.vercel.app/" target="_blank" rel="noopener" data-en="Full game">Hela spelet</a>
+              <a href="https://github.com/dannediesel/Swedle" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#code"/></svg><span data-en="Code">Kod</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <a class="cover" href="https://dannediesel.github.io/Elemental-Tower-Defense/" target="_blank" rel="noopener" aria-label="Spela Elemental Tower Defense i webbläsaren" data-label="Play Elemental Tower Defense in your browser"><img src="elemental.webp" alt="" width="1672" height="941"></a>
+          <div class="info">
+            <h3>Elemental Tower Defense</h3>
+            <p data-en="Build towers across six maps. Soak enemies first and an ice tower can freeze them in place. I kept combat rules separate from the graphics so I can test entire rounds without drawing the board.">Bygg torn på sex banor. Blöt ner fienderna så kan ett istorn frysa fast dem. Jag skilde spellogiken från grafiken så att jag kan testa hela omgångar utan att rita upp spelplanen.</p>
+            <ul class="tech"><li>Godot</li><li>GDScript</li><li>GitHub Actions</li></ul>
+            <div class="links">
+              <a class="accent" href="https://dannediesel.github.io/Elemental-Tower-Defense/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Play online">Spela online</span></a>
+              <a href="https://github.com/dannediesel/Elemental-Tower-Defense/releases/download/v1.0.0/ElementalTowerDefense-Windows-x64.zip" aria-label="Ladda ned för Windows, zip, 39 MB" data-label="Download for Windows, zip, 39 MB">Windows</a>
+              <a href="https://github.com/dannediesel/Elemental-Tower-Defense" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#code"/></svg><span data-en="Code">Kod</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" id="open-source" aria-labelledby="oss-heading">
+      <h2 id="oss-heading"><svg aria-hidden="true"><use href="#branch"/></svg><span data-en="My work on Storybook">Mina bidrag till Storybook</span></h2>
+      <div class="storybook">
+        <div class="contributions">
+          <article>
+            <h3 data-en="Markdown in documentation">Markdown i dokumentationen</h3>
+            <p data-en="Storybook displayed the asterisks around bold text in JSDoc. I fixed the formatting for parameters and return values and added tests to catch the bug if it comes back.">Storybook visade asteriskerna runt fetstil i JSDoc. Jag rättade formateringen för parametrar och returvärden och lade till tester som fångar felet om det kommer tillbaka.</p>
+            <a class="pr" href="https://github.com/storybookjs/storybook/pull/36612" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>Pull request #36612</a>
+          </article>
+          <article>
+            <h3 data-en="Upgrading viewport settings">Uppgradering av skärminställningar</h3>
+            <p data-en="I wrote a warning and tests for a removed viewport setting. A maintainer built on my work and replaced the warning with an automatic migration.">Jag lade till en varning och tester för en inställning som Storybook tagit bort. Den styrde vilken skärmstorlek som visades. En av projektets utvecklare byggde vidare på mitt bidrag och ersatte varningen med en automatisk migrering.</p>
+            <a class="pr" href="https://github.com/storybookjs/storybook/pull/37851" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>Pull request #37851</a>
+          </article>
+        </div>
+        <figure class="example">
+          <figcaption><span class="sb" aria-hidden="true">S</span><span data-en="JSDoc example">JSDoc-exempel</span></figcaption>
+          <pre lang="en"><code><span>/**</span>
+ <span>*</span> <b>@param</b> label
+ <span>*</span> Text on the **primary** button.
+ <span>*/</span></code></pre>
+          <div class="switch-row">
+            <span data-en="Result">Resultat</span>
+            <div class="switch" role="group" aria-label="Jämför formatering" data-label="Compare formatting">
+              <button data-example="before" aria-pressed="false" data-en="Before">Före</button>
+              <button data-example="after" aria-pressed="true" data-en="After">Efter</button>
+            </div>
+          </div>
+          <div class="result" lang="en" aria-live="polite"><code>label</code><span id="rendered">Text on the <strong>primary</strong> button.</span></div>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading"><svg aria-hidden="true"><use href="#person"/></svg><span data-en="About me">Om mig</span></h2>
+      <div class="bio">
+        <div>
+          <p data-en="I’m in my fifth year of software engineering. What I enjoy most about web development is getting to work on the whole application, from the interface to the database.">Jag går femte året på civilingenjörsprogrammet i mjukvaruteknik. Det jag uppskattar mest med webbutveckling är att få arbeta med hela applikationen, från gränssnittet till databasen.</p>
+          <p data-en="Outside university, I enjoy running, football and games. I combined my love of football and programming in Swedle, where I can challenge friends to see who knows the Swedish national team best.">På fritiden ägnar jag mig gärna åt löpning, fotboll och spel. I Swedle fick jag kombinera mitt fotbollsintresse med programmering. Där kan jag utmana mina vänner och se vem som kan mest om det svenska landslaget.</p>
+        </div>
+        <div class="contact">
+          <div class="actions">
+            <a class="btn primary" href="https://www.linkedin.com/in/daneyal-a-318232174/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+            <a class="btn ghost" href="https://github.com/dannediesel" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="cat.svg" alt="" width="32" height="29">daneyal<span>_</span></a>
+    <span data-en="Linköping, Sweden">Linköping, Sverige</span>
+  </footer>
+  <dialog id="demo" aria-labelledby="demo-heading" aria-describedby="rules">
+    <div class="modal">
+      <div class="demo-header"><h2 id="demo-heading">Swedle <small>Demo</small></h2><button class="close" aria-label="Stäng" data-label="Close" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+      <p id="rules" data-en="Guess a player from Sweden’s men’s national team. You have eight tries. Each guess tells you how the mystery player compares.">Gissa en spelare från Sveriges herrlandslag i fotboll. Du har åtta försök. Efter varje gissning ser du hur den hemliga spelaren skiljer sig från ditt val.</p>
+      <form id="guess">
+        <div class="selection"><select id="player" aria-label="Välj spelare" data-label="Select a player" required></select></div>
+        <button class="btn primary" data-en="Guess">Gissa</button>
+      </form>
+      <div class="feedback" aria-live="polite" aria-atomic="true"></div>
+      <div class="previous"></div>
+      <div class="demo-footer"><button id="restart" data-en="New round">Ny omgång</button><a href="https://swedle.vercel.app/" target="_blank" rel="noopener" data-en="Full game (sign-in required)">Hela spelet (inloggning krävs)</a></div>
+    </div>
+  </dialog>
+</body>
+</html>
