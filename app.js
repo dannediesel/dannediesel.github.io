@@ -10,38 +10,32 @@ const guessForm = $('#guess');
 const statusText = $('.feedback');
 const historyList = $('.previous');
 
-const translations = $$('[data-en]').map(el => [el, el.textContent, el.dataset.en]);
-const labels = $$('[data-label]').map(el => [el, el.getAttribute('aria-label'), el.dataset.label]);
-const titleSV = document.title;
+const translations = $$('[data-sv]').map(el => [el, el.dataset.sv, el.textContent]);
+const labels = $$('[data-label-sv]').map(el => [el, el.dataset.labelSv, el.getAttribute('aria-label')]);
+const titleEN = document.title;
 const description = $('meta[name=description]');
-const descriptionSV = description.content;
-let english = false;
+const descriptionEN = description.content;
+let english = true;
 function tr(sv, en) {
   return english ? en : sv;
 }
 
-function setLanguage(lang, remember = false) {
+function setLanguage(lang, updateUrl = false) {
   english = lang === 'en';
   document.documentElement.lang = lang;
-  document.title = tr(titleSV, 'Daneyal A. · Software development in Linköping');
-  description.content = tr(descriptionSV, 'I’m Daneyal, a software engineering student at Linköping University. Play Swedle and Elemental Tower Defense or explore my work on Storybook.');
+  document.title = tr('Daneyal A. · Mjukvaruutveckling i Linköping', titleEN);
+  description.content = tr('Jag läser mjukvaruteknik vid Linköpings universitet. Prova Jobfolio, Swedle och Elemental Tower Defense eller se mina bidrag till Storybook.', descriptionEN);
+  $$('[data-job-demo]').forEach(link => link.href = tr('jobfolio.html?lang=sv', 'jobfolio.html'));
   translations.forEach(([el, sv, en]) => el.textContent = tr(sv, en));
   labels.forEach(([el, sv, en]) => el.setAttribute('aria-label', tr(sv, en)));
   $$('[data-lang]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
-  if (remember) {
+  if (updateUrl) {
     const url = new URL(location.href);
     url.searchParams.set('lang', lang);
     history.replaceState(null, '', url);
-    try { localStorage.setItem('lang', lang); } catch {}
   }
 }
-function initialLanguage() {
-  const language = new URLSearchParams(location.search).get('lang');
-  if (['sv','en'].includes(language)) return language;
-  try { if (localStorage.getItem('lang') === 'en') return 'en'; } catch {}
-  return 'sv';
-}
-setLanguage(initialLanguage());
+setLanguage(new URLSearchParams(location.search).get('lang') === 'sv' ? 'sv' : 'en');
 $$('[data-lang]').forEach(button => button.addEventListener('click', () => {
   setLanguage(button.dataset.lang, true);
 }));

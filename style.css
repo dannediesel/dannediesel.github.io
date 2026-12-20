@@ -253,3 +253,10 @@ select{appearance:none;display:block;width:100%;font:inherit;cursor:pointer;text
  nav a{font-size:.9rem}
  .languages{margin-left:1.05rem;padding-left:.8rem}
 }
+
+.jobfolio{grid-column:1/-1}
+@media(min-width:46.01rem){
+ .jobfolio{display:grid;grid-template-columns:1fr 1fr}
+ .jobfolio .cover{position:relative;aspect-ratio:auto;min-height:clamp(20rem,27vw,24rem)}
+ .jobfolio .cover img{position:absolute;inset:0}
+}
