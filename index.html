@@ -16,7 +16,7 @@
   <link rel="icon" href="cat.svg" type="image/svg+xml">
   <link rel="preload" as="font" href="SpaceGrotesk_700Bold.woff" type="font/woff" crossorigin>
   <link rel="preload" as="image" href="desk.webp">
-  <link rel="stylesheet" href="style.css?v=jobfolio1">
+  <link rel="stylesheet" href="style.css?v=portfolio2">
   <script defer src="app.js?v=jobfolio1"></script>
 </head>
 <body id="top">
@@ -38,9 +38,9 @@
     <div class="wrap bar">
       <a class="brand" href="#top"><img src="cat.svg" alt="" width="39" height="35">daneyal<span>_</span></a>
       <nav id="nav" aria-label="Menu" data-label-sv="Meny">
+        <a href="#about" data-sv="Om mig">About me</a>
         <a href="#projects" data-sv="Projekt">Projects</a>
         <a href="#open-source" lang="en">Open source</a>
-        <a href="#about" data-sv="Om mig">About me</a>
         <a class="linkedin" href="https://www.linkedin.com/in/daneyal-a-318232174/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
       </nav>
       <div class="languages" role="group" aria-label="Language" data-label-sv="Språk">
@@ -57,11 +57,19 @@
       </div>
       <div class="wrap intro">
         <h1 id="name"><span data-sv="Hej, jag är">Hi, I’m</span>Daneyal<span class="period">.</span></h1>
-        <p data-sv="Jag läser mjukvaruteknik vid Linköpings universitet. Jag tycker om att bygga webbappar, utveckla spel och bidra till projekt med öppen källkod.">I study software engineering at Linköping University. I enjoy building web apps, developing games and contributing to open source projects.</p>
+        <p data-sv="Jag läser mjukvaruteknik vid Linköpings universitet. Jag gillar att bygga saker, ta reda på hur de fungerar och bidra till projekt med öppen källkod.">I’m a software engineering student at Linköping University. I like building things, figuring out how they work and contributing to open source projects.</p>
         <div class="actions">
           <a class="btn primary" href="#projects"><svg aria-hidden="true"><use href="#grid"/></svg><span data-sv="Se projekt">View projects</span></a>
           <a class="btn ghost" href="https://github.com/dannediesel" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
         </div>
+      </div>
+    </section>
+    <section class="wrap section" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading"><svg aria-hidden="true"><use href="#person"/></svg><span data-sv="Om mig">About me</span></h2>
+      <div class="bio">
+        <p data-sv="Jag går femte året på civilingenjörsprogrammet i mjukvaruteknik vid Linköpings universitet och har valt att inrikta mig på storskalig mjukvaruutveckling.">I’m currently in my fifth year at Linköping University, specializing in large-scale software development.</p>
+        <p data-sv="Jag har alltid varit nyfiken på hur saker fungerar och gillar att lära mig nya saker längs vägen. Jag lär mig bäst när jag får testa själv, och det är oftast så mina egna projekt börjar.">I’ve always enjoyed figuring out how things work and learning new things along the way. I tend to learn best by trying things out myself, which is how most of my side projects get started.</p>
+        <p data-sv="På fritiden gillar jag att springa, titta på fotboll och spela tv-spel.">Outside of my studies, I enjoy running, watching football and playing video games.</p>
       </div>
     </section>
     <section class="wrap section" id="projects" aria-labelledby="work-heading">
@@ -71,7 +79,7 @@
           <a class="cover" href="jobfolio.html" data-job-demo target="_blank" rel="noopener" aria-label="Try Jobfolio with sample jobs" data-label-sv="Prova Jobfolio med fiktiva jobb"><img src="jobfolio.webp" alt="" width="1250" height="800"></a>
           <div class="info">
             <h3>Jobfolio</h3>
-            <p data-sv="Jag byggde ett tillägg för Chrome och Edge där du kan spara jobbannonser och följa dina ansökningar. När du flyttar ett kort från Sparad till Skickad föreslår Jobfolio nästa steg. Allt sparas lokalt i webbläsaren.">I built a Chrome and Edge extension that saves job listings and tracks applications. Move a card from Saved to Applied and Jobfolio suggests the next step. Your data stays in your browser.</p>
+            <p data-sv="Jobfolio är ett tillägg för Chrome och Edge som hjälper dig att spara jobbannonser och hålla koll på dina ansökningar och sista ansökningsdagar. Tillägget har stöd för sex jobbsajter, upptäcker dubbletter automatiskt och sparar all information lokalt i webbläsaren.">Jobfolio is a browser extension for Chrome and Edge that helps users save job listings, organize applications and keep track of deadlines. It supports six job platforms, automatically detects duplicate listings and stores all data locally.</p>
             <ul class="tech"><li>React</li><li>TypeScript</li><li>Manifest V3</li><li>IndexedDB</li></ul>
             <div class="links">
               <a class="accent" href="jobfolio.html" data-job-demo target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span data-sv="Prova demo">Try demo</span></a>
@@ -83,8 +91,8 @@
           <button type="button" class="cover" data-demo aria-label="Play a short Swedle demo" data-label-sv="Prova en kort demo av Swedle"><img src="swedle.webp" alt="" width="1260" height="630"></button>
           <div class="info">
             <h3>Swedle</h3>
-            <p data-sv="Kan du gissa rätt svensk landslagsspelare på åtta försök? Jag byggde spelet så att alla får samma spelare varje dag och kan fortsätta där de slutade.">Can you guess a Swedish international footballer in eight tries? I built the game so everyone gets the same player each day, but each person can pick up where they left off.</p>
-            <ul class="tech"><li>React</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li></ul>
+            <p data-sv="Swedle är ett fullstackprojekt där du har åtta försök på dig att gissa en spelare från det svenska herrlandslaget i fotboll. Efter varje gissning får du ledtrådar om spelarens position, födelseår och tidigare klubbar.">Swedle is a full-stack football guessing game where players have eight attempts to identify a footballer from Sweden’s men’s national team. Each guess provides clues based on the player’s position, birth year and club history.</p>
+            <ul class="tech"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Prisma</li></ul>
             <div class="links">
               <button class="accent" type="button" data-demo><svg aria-hidden="true"><use href="#play"/></svg><span data-sv="Prova demo">Try demo</span></button>
               <a href="https://swedle.vercel.app/" target="_blank" rel="noopener" data-sv="Hela spelet">Full game</a>
@@ -96,7 +104,7 @@
           <a class="cover" href="https://dannediesel.github.io/Elemental-Tower-Defense/" target="_blank" rel="noopener" aria-label="Play Elemental Tower Defense in your browser" data-label-sv="Spela Elemental Tower Defense i webbläsaren"><img src="elemental.webp" alt="" width="1672" height="941"></a>
           <div class="info">
             <h3>Elemental Tower Defense</h3>
-            <p data-sv="Bygg torn på sex banor. Blöt ner fienderna så kan ett istorn frysa fast dem. Jag skilde spellogiken från grafiken så att jag kan testa hela omgångar utan att rita upp spelplanen.">Build towers across six maps. Soak enemies first and an ice tower can freeze them in place. I kept combat rules separate from the graphics so I can test entire rounds without drawing the board.</p>
+            <p data-sv="Elemental Tower Defense är ett strategispel i 2D som jag har varit med och utvecklat i Godot. På sex olika banor bygger, uppgraderar och kombinerar du torn för att försvara dig mot vågor av fiender. De sex torntyperna bygger på olika element och kan kombineras på 15 unika sätt.">Elemental Tower Defense is a 2D strategy game I co-developed in Godot. Players build, upgrade and combine elemental towers to defend against waves of enemies across six maps. The game features six elemental tower types and 15 unique tower combinations.</p>
             <ul class="tech"><li>Godot</li><li>GDScript</li><li>GitHub Actions</li></ul>
             <div class="links">
               <a class="accent" href="https://dannediesel.github.io/Elemental-Tower-Defense/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#play"/></svg><span data-sv="Spela online">Play online</span></a>
@@ -108,22 +116,23 @@
       </div>
     </section>
     <section class="wrap section" id="open-source" aria-labelledby="oss-heading">
-      <h2 id="oss-heading"><svg aria-hidden="true"><use href="#branch"/></svg><span data-sv="Mina bidrag till Storybook">My work on Storybook</span></h2>
+      <h2 id="oss-heading"><svg aria-hidden="true"><use href="#branch"/></svg><span data-sv="Bidrag till öppen källkod">Open Source Contributions</span></h2>
+      <h3 class="oss-project"><img src="storybook.svg" alt="" width="26" height="32">Storybook</h3>
       <div class="storybook">
         <div class="contributions">
           <article>
-            <h3 data-sv="Markdown i dokumentationen">Markdown in documentation</h3>
+            <h4 data-sv="Markdown i dokumentationen">Markdown in documentation</h4>
             <p data-sv="Storybook visade asteriskerna runt fetstil i JSDoc. Jag rättade formateringen för parametrar och returvärden och lade till tester som fångar felet om det kommer tillbaka.">Storybook displayed the asterisks around bold text in JSDoc. I fixed the formatting for parameters and return values and added tests to catch the bug if it comes back.</p>
             <a class="pr" href="https://github.com/storybookjs/storybook/pull/36612" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>Pull request #36612</a>
           </article>
           <article>
-            <h3 data-sv="Uppgradering av skärminställningar">Upgrading viewport settings</h3>
+            <h4 data-sv="Uppgradering av skärminställningar">Upgrading viewport settings</h4>
             <p data-sv="Jag lade till en varning och tester för en inställning som Storybook tagit bort. Den styrde vilken skärmstorlek som visades. En av projektets utvecklare byggde vidare på mitt bidrag och ersatte varningen med en automatisk migrering.">I wrote a warning and tests for a removed viewport setting. A maintainer built on my work and replaced the warning with an automatic migration.</p>
             <a class="pr" href="https://github.com/storybookjs/storybook/pull/37851" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>Pull request #37851</a>
           </article>
         </div>
         <figure class="example">
-          <figcaption><span class="sb" aria-hidden="true">S</span><span data-sv="JSDoc-exempel">JSDoc example</span></figcaption>
+          <figcaption><svg aria-hidden="true"><use href="#code"/></svg><span data-sv="JSDoc-exempel">JSDoc example</span></figcaption>
           <pre lang="en"><code><span>/**</span>
  <span>*</span> <b>@param</b> label
  <span>*</span> Text on the **primary** button.
@@ -139,24 +148,13 @@
         </figure>
       </div>
     </section>
-    <section class="wrap section" id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading"><svg aria-hidden="true"><use href="#person"/></svg><span data-sv="Om mig">About me</span></h2>
-      <div class="bio">
-        <div>
-          <p data-sv="Jag går femte året på civilingenjörsprogrammet i mjukvaruteknik. Det jag uppskattar mest med webbutveckling är att få arbeta med hela applikationen, från gränssnittet till databasen.">I’m in my fifth year of software engineering. What I enjoy most about web development is getting to work on the whole application, from the interface to the database.</p>
-          <p data-sv="På fritiden ägnar jag mig gärna åt löpning, fotboll och spel. I Swedle fick jag kombinera mitt fotbollsintresse med programmering. Där kan jag utmana mina vänner och se vem som kan mest om det svenska landslaget.">Outside university, I enjoy running, football and games. I combined my love of football and programming in Swedle, where I can challenge friends to see who knows the Swedish national team best.</p>
-        </div>
-        <div class="contact">
-          <div class="actions">
-            <a class="btn primary" href="https://www.linkedin.com/in/daneyal-a-318232174/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
-            <a class="btn ghost" href="https://github.com/dannediesel" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
   <footer class="wrap">
     <a class="brand" href="#top"><img src="cat.svg" alt="" width="32" height="29">daneyal<span>_</span></a>
+    <div class="contact actions">
+      <a class="btn primary" href="https://www.linkedin.com/in/daneyal-a-318232174/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/dannediesel" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+    </div>
     <span data-sv="Linköping, Sverige">Linköping, Sweden</span>
   </footer>
   <dialog id="demo" aria-labelledby="demo-heading" aria-describedby="rules">
