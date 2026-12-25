@@ -24,8 +24,8 @@ function setLanguage(lang, updateUrl = false) {
   english = lang === 'en';
   document.documentElement.lang = lang;
   document.title = tr('Daneyal A. · Mjukvaruutveckling i Linköping', titleEN);
-  description.content = tr('Jag läser mjukvaruteknik vid Linköpings universitet. Prova Jobfolio, Swedle och Elemental Tower Defense eller se mina bidrag till Storybook.', descriptionEN);
-  $$('[data-job-demo]').forEach(link => link.href = tr('jobfolio.html?lang=sv', 'jobfolio.html'));
+  description.content = tr('Jag läser mjukvaruteknik vid Linköpings universitet. Prova Tabphase, Swedle och Elemental Tower Defense eller se mina bidrag till Storybook.', descriptionEN);
+  $$('[data-job-demo]').forEach(link => link.href = tr('tabphase.html?lang=sv', 'tabphase.html'));
   translations.forEach(([el, sv, en]) => el.textContent = tr(sv, en));
   labels.forEach(([el, sv, en]) => el.setAttribute('aria-label', tr(sv, en)));
   $$('[data-lang]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === lang)));
